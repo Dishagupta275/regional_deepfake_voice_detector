@@ -1,6 +1,5 @@
 data/
 features/
-models/
 *.wav
 *.mp3
 *.ogg

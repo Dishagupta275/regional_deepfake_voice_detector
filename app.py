@@ -298,9 +298,13 @@ def main():
             ascending=False
         )
 
-        st.bar_chart(
-            prob_df.set_index("class")
-        )
+        fig, ax = plt.subplots(figsize=(6, 3))
+        ax.barh(prob_df["class"], prob_df["probability"] * 100)
+        ax.invert_yaxis()
+        ax.set_xlabel("Probability (%)")
+        ax.set_xlim(0, 100)
+        st.pyplot(fig)
+        plt.close(fig)
 
         st.metric(
             "Highest Prediction Confidence",

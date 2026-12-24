@@ -1,0 +1,42 @@
+{
+  "RandomForest": {
+    "accuracy_mean": 0.9187824187824187,
+    "accuracy_std": 0.019971607344673126,
+    "macro_f1_mean": 0.8820259555497039,
+    "macro_f1_std": 0.036892776059250544,
+    "per_class_f1_pooled": {
+      "ai_generated": 0.944,
+      "real": 0.769,
+      "voice_changer": 0.946
+    }
+  },
+  "CNN_logmel": {
+    "accuracy_mean": 0.9400491400491401,
+    "accuracy_std": 0.05458847816124678,
+    "macro_f1_mean": 0.9259511021137186,
+    "macro_f1_std": 0.06265199708726872,
+    "per_class_f1_pooled": {
+      "ai_generated": 0.989,
+      "real": 0.844,
+      "voice_changer": 0.953
+    }
+  },
+  "LSTM_mfcc": {
+    "accuracy_mean": 0.9139366639366638,
+    "accuracy_std": 0.05753577096186833,
+    "macro_f1_mean": 0.894434050641481,
+    "macro_f1_std": 0.07290610459544289,
+    "per_class_f1_pooled": {
+      "ai_generated": 0.854,
+      "real": 0.879,
+      "voice_changer": 0.949
+    }
+  },
+  "classes": [
+    "ai_generated",
+    "real",
+    "voice_changer"
+  ],
+  "folds": 5,
+  "epochs": 30
+}

@@ -1,0 +1,6 @@
+{
+  "model": "Random Forest",
+  "dataset_size": 172,
+  "accuracy": "91.9% (5-fold grouped CV)",
+  "features": "MFCC + Log-Mel + spectral"
+}
